@@ -6,7 +6,7 @@ As questões estão distribuídas em vários seções:
 
 * [Expo](https://github.com/react-native-drops/react-native-faq/wiki/Expo)
 
-* Testes
+* [Testes](https://github.com/react-native-drops/react-native-faq/wiki/Testes)
 
 * Módulos nativos
 
